@@ -1,0 +1,14 @@
+{
+  "name": "examenexpressalexandragp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bloquec.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Alexandra guerrero picos",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

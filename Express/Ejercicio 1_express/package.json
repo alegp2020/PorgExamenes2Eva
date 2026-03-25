@@ -1,0 +1,19 @@
+{
+  "name": "ejercicio-1_express",
+  "version": "1.0.0",
+  "description": "ejericicio 1 expres",
+   "type": "module", 
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "ejericicio1"
+  ],
+  "author": "Alexandra",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "name": "ejercicioejemplo",
+  "version": "1.0.0",
+  "description": "ejemplo de express ",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "npm",
+    "ejemplo"
+  ],
+  "author": "Alexndra",
+  "license": "ISC"
+}
